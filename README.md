@@ -33,10 +33,10 @@
 
 ## 📝 Recent Posts ([욱개로그](https://iamkanguk97.github.io))
 <!-- BLOG-POST-LIST:START -->
+- [[인증과 인가를 찾아서 - 3편] OIDC와 소셜 로그인](https://iamkanguk97.github.io/posts/oidc/) — 2026.12.14
+- [[인증과 인가를 찾아서 - 2편] OAuth 이해하기](https://iamkanguk97.github.io/posts/oauth/) — 2026.12.14
+- [[인증과 인가를 찾아서 - 1편] 세션과 JWT, 그리고 Refresh Token](https://iamkanguk97.github.io/posts/session-jwt-refresh-token/) — 2026.12.11
 - [[외워서 끝내는 SSL과 최소한의 암호기술 - 2편] 비대칭키, 디지털 서명, 인증서](https://iamkanguk97.github.io/posts/ssl-and-crypto-part-2/) — 2026.12.11
 - [[외워서 끝내는 SSL과 최소한의 암호기술 - 1편] 체크섬, 해시, 대칭키](https://iamkanguk97.github.io/posts/ssl-and-crypto-part-1/) — 2026.12.09
-- [[정올 1161] 재귀의 기초인 하노이 탑](https://iamkanguk97.github.io/posts/hanoi-tower/) — 2026.11.06
-- [[객체지향의 사실과 오해 - 1편] 협력하는 객체들의 공동체](https://iamkanguk97.github.io/posts/oop-facts-and-misconceptions-part-1/) — 2026.11.04
-- [[HTTP의 기초를 찾아서 - 4편] 캐시와 쿠키, 그리고 실무에서 만나는 헤더](https://iamkanguk97.github.io/posts/http-basics-part-4/) — 2026.10.29
 
 <!-- BLOG-POST-LIST:END -->
